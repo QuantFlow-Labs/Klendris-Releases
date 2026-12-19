@@ -1,0 +1,3 @@
+# The installer binary is published as a GitHub Release asset only;
+# never commit it to this repository's history.
+*.exe

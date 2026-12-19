@@ -1,0 +1,46 @@
+Klendris (Beta) — License
+
+Copyright (c) 2026 QuantFlow-Labs. All rights reserved.
+
+Klendris is closed-source software in beta stage. This Beta License covers
+the Klendris installer and application binaries distributed through the
+official QuantFlow-Labs GitHub releases.
+
+GRANT OF USE
+------------
+During the beta period you may download, install and use Klendris free of
+charge on your own computers, for private and evaluation purposes.
+
+RESTRICTIONS
+------------
+You may not:
+- redistribute, resell, rent, lease or sublicense the installer or the
+  application binaries, in whole or in part;
+- modify, decompile or reverse engineer the binaries, except where such
+  restrictions are prohibited by applicable law;
+- use Klendris to provide a competing hosted/commercial service based on
+  the distributed binaries.
+
+All rights not expressly granted are reserved by QuantFlow-Labs, including
+future commercial exploitation of Klendris.
+
+BETA STATUS — NO WARRANTY
+-------------------------
+Klendris is provided "as is", without warranty of any kind, express or
+implied, including fitness for a particular purpose. This is beta software:
+it may contain defects, may lose data, and its features, prices and
+availability may change or be discontinued at any time. Backtest and
+analysis results are simulations based on historical data and do not
+constitute financial advice or a guarantee of future results. Use at your
+own risk.
+
+TRADEMARKS AND THIRD PARTIES
+----------------------------
+Klendris and QuantFlow-Labs are names of the respective owners. Third-party
+components (including Qt, TA-Lib and the Interactive Brokers TWS API) remain
+subject to their own licenses.
+
+FEEDBACK
+--------
+Beta feedback, bug reports and suggestions are welcome via GitHub
+Discussions and Issues in the QuantFlow-Labs/Klendris-Releases repository.
